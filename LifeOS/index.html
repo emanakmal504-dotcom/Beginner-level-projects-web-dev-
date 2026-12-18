@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeOS</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+   <div class="wrapper">
+    <aside class="sidebar">
+        <div id="logo" href="">
+        </div><h2 style="font-family:italic;">LifeOS</h2>
+        <a id="overviewlink" href="#overview">
+            <i data-lucide="layout-dashboard"></i>
+            overview</a>
+        <a id="mytasklink" href="#mytask">
+            <i data-lucide="check-circle"></i>
+            MY Tasks</a>
+        <a id="dailyhabitslink" href="#dailyhabits">
+            <i data-lucide="calendar"></i>
+            Daily Habits</a>
+        <a id="focuslink" href="#focus">
+            <i data-lucide="clock"></i>
+            Focus Room</a>
+         <div class="resize-handle"></div>
+         <div class="logout">
+    <i data-lucide="log-out"></i>
+    <span>Logout</span>
+</div>
+    </aside>
+    <main class="mainarea">
+        <header class="header">
+        <div class="welcome">
+<h2>
+                <i data-lucide="sun" class="sun"></i>
+                Goodafternoon, <span id="username"></span>
+</h2>
+            <h1>Welcome</h1>
+            <p id="date">
+                <i data-lucide="calendar"></i>
+            </p>
+            <p id="message">
+                <i data-lucide="message-square"></i>
+           Are you ready to complete your tasks today?
+           
+            </p>
+        </div>
+        <div class="searcharea">
+            <search>
+                <input  id="searchinput"placeholder="search anything.....">
+                <button id="searchbutton">
+                Search
+                </button>
+            </search>
+        </div>
+        <button id="togglebutton">Theme</button>
+        </header>
+
+            <section class="overview" id="overview">
+                <div class="overview-art" aria-hidden="true">
+                    <svg class="overview-plant" viewBox="0 0 88 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <ellipse cx="32" cy="34" rx="11" ry="22" fill="#8FCB8A" transform="rotate(-28 32 34)"/>
+                        <ellipse cx="56" cy="30" rx="12" ry="24" fill="#7EBF79" transform="rotate(22 56 30)"/>
+                        <ellipse cx="44" cy="40" rx="10" ry="20" fill="#97D492"/>
+                        <path d="M44 78 C44 58 44 40 44 22" stroke="#6AAE66" stroke-width="2.4" stroke-linecap="round"/>
+                        <path d="M28 92 C28 84 60 84 60 92 L57 102 C57 106 31 106 31 102 Z" fill="#F7F9FC"/>
+                        <ellipse cx="44" cy="90" rx="15" ry="5" fill="#EEF2F8"/>
+                        <path d="M44 86.5 C42.2 84.8 39.2 84.8 39.2 87.2 C39.2 89.6 44 93 44 93 C44 93 48.8 89.6 48.8 87.2 C48.8 84.8 45.8 84.8 44 86.5 Z" fill="#E4B7D8"/>
+                    </svg>
+                    <p class="overview-quote">Better<br>Habits<br>Brighter<br>Future <span>♡</span></p>
+                </div>
+                <h2>OVERVIEW</h2>
+                <h3>Welcome</h3>
+                <p> <p>
+    Small steps every day lead to beautiful changes.
+    Plan your day, nurture your habits, and grow at your own pace.
+</p></p>
+                <div class="stats">
+                    <div id="task"> <h3>Total tasks </h3>
+                    <p id="number">0</p>
+                    </div>
+                    <div id="2nd"> <h3>Completed tasks</h3>
+                    <p id="completedcount">0</p>
+                    </div>
+                    <div id="3rd">
+                        <h3> Daily progress</h3>
+                        <p id="dailyprogress">0%</p>
+                    </div>
+                </div>
+            </section>
+            <section class="mytask" id="mytask">
+                <h2>My Tasks</h2>
+             <input type="text" placeholder="Add a new task" id="taskInput">
+             <button id="addTaskButton">Add Task</button>
+             <div id="taskList"></div>
+            </section>
+            <div class="bottom-panels">
+            <section class="habits" id="dailyhabits">
+                <h2>Daily Habits</h2>
+                <div class="habits-banner">
+                    <div class="habits-art" aria-hidden="true">
+                        <svg class="habits-calendar" viewBox="0 0 88 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="12" width="52" height="48" rx="10" fill="#F7D6E8"/>
+                            <rect x="8" y="12" width="52" height="14" rx="10" fill="#E8A8C6"/>
+                            <rect x="8" y="20" width="52" height="6" fill="#E8A8C6"/>
+                            <circle cx="20" cy="19" r="3" fill="#F8EEF4"/>
+                            <circle cx="48" cy="19" r="3" fill="#F8EEF4"/>
+                            <path d="M26 42 C24.4 40.2 21.6 40.2 21.6 42.6 C21.6 45 26 48.4 26 48.4 C26 48.4 30.4 45 30.4 42.6 C30.4 40.2 27.6 40.2 26 42 Z" fill="#E8A8C6"/>
+                            <path d="M40 40 C38.4 38.2 35.6 38.2 35.6 40.6 C35.6 43 40 46.4 40 46.4 C40 46.4 44.4 43 44.4 40.6 C44.4 38.2 41.6 38.2 40 40 Z" fill="#F0BFD3"/>
+                            <ellipse cx="62" cy="44" rx="8" ry="16" fill="#8FCB8A" transform="rotate(28 62 44)"/>
+                            <ellipse cx="72" cy="38" rx="7" ry="14" fill="#7EBF79" transform="rotate(-18 72 38)"/>
+                        </svg>
+                        <p class="habits-quote">Build good habits,<br>create a better you!<br><span>♡</span></p>
+                    </div>
+                </div>
+                <div class="habits-list"></div>
+                <button type="button" class="habit-add" id="addHabitButton">
+                    <i data-lucide="plus"></i>
+                    Add your first habit
+                </button>
+            </section>
+             <section class="focusroom" id="focus">
+                <h2>Focus Room</h2>
+                <div class="timerdisplay">
+                    <div class="focus-art" aria-hidden="true">
+                        <p class="focus-quote">Focus<br>Today<br>Achieve<br>Tomorrow <span>♡</span></p>
+                        <svg class="focus-leaves" viewBox="0 0 70 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M38 86 C38 60 38 36 36 12" stroke="#7EBF79" stroke-width="2.2" stroke-linecap="round"/>
+                            <ellipse cx="24" cy="28" rx="10" ry="18" fill="#8FCB8A" transform="rotate(-32 24 28)"/>
+                            <ellipse cx="50" cy="40" rx="9" ry="16" fill="#7EBF79" transform="rotate(28 50 40)"/>
+                            <ellipse cx="28" cy="56" rx="8" ry="14" fill="#A3D89C" transform="rotate(-24 28 56)"/>
+                            <ellipse cx="48" cy="66" rx="7" ry="13" fill="#8FCB8A" transform="rotate(30 48 66)"/>
+                        </svg>
+                    </div>
+                    <div class="timer-pill">
+                        <i data-lucide="clock"></i>
+                        <p>25:00</p>
+                    </div>
+                    <div class="timer-actions">
+                    <button id="start"><i data-lucide="play"></i> Start</button>
+                    <button id="pause"><i data-lucide="pause"></i> Pause</button>
+                    <button id="reset"><i data-lucide="rotate-ccw"></i> Reset</button>
+                    </div>
+                    </div>
+             </section>
+            </div>
+
+                        </div>
+                    </div>
+                
+    </main>
+   </div> 
+ <script>
+  lucide.createIcons();
+</script>  
+</body>
+<script src="script.js"></script>
